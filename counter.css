@@ -1,0 +1,47 @@
+body{
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background: linear-gradient(135deg,#1f0036,#000000);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+header{
+    margin-top: 60px;
+    color: white;
+
+}
+main{
+     display: inline-flex;
+     margin-top: 50px;
+     background:rgba(0, 0, 0, 0.158);
+     border: 1px solid rgba(255, 255, 255,0.3);
+     border-radius: 10px;
+     backdrop-filter: blur(12px);
+     -webkit-backdrop-filter: blur(12px);
+     box-shadow: 0 0 20px rgba(128, 0, 128, 0.4);
+     padding: 30px;
+     color: white;
+}
+.btns{
+    background:rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 1px solid rgba(255, 255, 255,0.3);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 16px;
+    margin:  0 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.btns:hover{
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 10px rgba(128, 0, 128, 0.5);
+}
+footer{
+    margin-top: 50px;
+    color: white;
+}
